@@ -70,9 +70,9 @@ namespace MyTileGame
 ```
 
 ## Contributing
-If you'd like to contribute to the PETSCIITile Framework, please read our [Contribution Guidelines](https://github.com/jossse69/PETSCII-Tile/blob/main/CONTRIBUTING.md) for more information on how to get involved.
+If you'd like to contribute to the PETSCIITile Framework, please read our [Contribution Guidelines](https://github.com/jossse69/PETSCII-Tile/blob/master/CONTRIBUTING.md) for more information on how to get involved.
 
 ## License
-PETSCIITile Framework is licensed under the [MIT License](https://github.com/jossse69/PETSCII-Tile/blob/master/CONTRIBUTING.md).
+PETSCIITile Framework is licensed under the [MIT License](https://github.com/jossse69/PETSCII-Tile/blob/master/LICENSE.txt).
 
 We hope you enjoy using the PETSCIITile Framework and have fun creating your tile-based games!
