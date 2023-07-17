@@ -23,4 +23,4 @@ By the end of this tutorial, you will have created a complete tile-based game us
 
 Now, let's move on to Step 2: Setting Up the Project, where we'll start building our game from scratch!
 
-[Next Step: Step 2: Setting Up the Project](https://chat.openai.com/c/Step-2-Setting-Up-the-Project)
+[Next Step: Step 2: Setting Up the Project](Step-2-Setting-Up-the-Project)
